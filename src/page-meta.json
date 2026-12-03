@@ -1,0 +1,16 @@
+{
+  "/": ["Villa Aurelia | A slower way to experience luxury", "Discover Villa Aurelia, a fictional lakeside retreat on Lake Como with four suites, lakeside dining and a private dock.", "hero"],
+  "/rooms": ["Rooms & Suites | Villa Aurelia", "Explore four distinct lakeside accommodations at Villa Aurelia, from a secluded garden suite to a private residence.", "lakeview"],
+  "/rooms/garden-suite": ["The Garden Suite | Villa Aurelia", "A 42 m² garden retreat with a private terrace at Villa Aurelia. From €290 per night.", "garden"],
+  "/rooms/lakeview-suite": ["The Lakeview Suite | Villa Aurelia", "A 56 m² suite with shuttered French doors and a balcony overlooking Lake Como. From €420 per night.", "lakeview"],
+  "/rooms/aurelia-suite": ["The Aurelia Suite | Villa Aurelia", "An 84 m² signature suite with frescoes, original plasterwork and a panoramic lake view. From €690 per night.", "aurelia"],
+  "/rooms/private-villa": ["The Private Villa | Villa Aurelia", "A 180 m² three-bedroom private residence on Lake Como. From €1,250 per night.", "private"],
+  "/experiences": ["Experiences | Villa Aurelia", "Explore private boat trips, sunset aperitivi, the pool, the spa and the gardens at Villa Aurelia.", "boat-wide"],
+  "/dining": ["La Terrazza Dining | Villa Aurelia", "See the seasonal Italian dinner menu at La Terrazza, a fictional lakeside restaurant.", "dining"],
+  "/spa": ["Spa & Wellness | Villa Aurelia", "Visit Villa Aurelia’s infinity pool and wellness spa, with warm stone arches and botanical treatments.", "spa"],
+  "/gallery": ["Gallery | Villa Aurelia", "Explore the rooms, gardens and shoreline of Villa Aurelia in the Lake Como photo gallery.", "dawn"],
+  "/about": ["About the Villa | Villa Aurelia", "Discover the story of an imagined historic villa on the western shore of Lake Como.", "villa"],
+  "/contact": ["Contact | Villa Aurelia", "Location and fictional contact information for the Villa Aurelia hospitality portfolio project.", "villa"],
+  "/booking": ["Book Your Stay | Villa Aurelia", "Plan a simulated Villa Aurelia reservation with dates, accommodation and optional experiences.", "hero"],
+  "/privacy": ["Privacy | Villa Aurelia", "Privacy information for the Villa Aurelia portfolio website and reservation demonstration.", "villa"]
+}
